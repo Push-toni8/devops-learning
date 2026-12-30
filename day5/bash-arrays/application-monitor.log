@@ -1,0 +1,12 @@
+[2026-12-30 10:51:30] Application Monitor started
+[2026-12-30 10:56:27] [INFO] Service is running: nginx
+[2026-12-30 10:56:27] [INFO] Service is running: cron
+[2026-12-30 10:56:27] [ERROR] Invalid service: ssh
+[2026-12-30 10:56:27] [ERROR] Invalid service: mysql
+[2026-12-30 10:56:27] [ERROR] Invalid service: redis
+[2026-12-30 10:58:28] [INFO] Service is running: nginx
+[2026-12-30 10:58:28] [INFO] Service is running: cron
+[2026-12-30 10:58:28] [ERROR] Invalid service: ssh
+[2026-12-30 10:58:28] [ERROR] Invalid service: mysql
+[2026-12-30 10:58:28] [ERROR] Invalid service: redis
+[2026-12-30 10:58:28] [SUMMARY] Total Services: 5, Running: 2, Stopped: 0, Invalid: 3
